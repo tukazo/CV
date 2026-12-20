@@ -19,7 +19,7 @@ function draw(){
  $('nav').setAttribute('aria-label',p.nav)
  $('nav').innerHTML=p.tabs.map((t,j)=>`<a href="#${pages[j]}" ${i===j?'aria-current="page"':''}>${t}</a>`).join('')
  const body=[
- `<section class="hero"><div><small>FinTech &nbsp; / &nbsp; B2B Payments</small><h1>${p.name}</h1><h2>${p.role}</h2><p>${p.intro}</p><div class="meta">◎ &nbsp;${p.city} &nbsp; · &nbsp; ${p.mode}</div></div><img src="layers.svg" alt=""></section>
+ `<section class="hero"><div><small>FinTech &nbsp; / &nbsp; B2B Payments</small><h1>${p.name}</h1><h2>${p.role}</h2><p>${p.intro}</p><div class="meta">◎ &nbsp;${p.city} &nbsp; · &nbsp; ${p.mode}</div></div></section>
  <section class="stats"><small>${p.caption}</small><div>${p.metrics.map(([v,k])=>`<div><strong>${v}</strong>${k}</div>`).join('')}</div></section>
  <section class="row"><h2>${p.tabs[0]}</h2><div><p>${p.about}</p><p>${p.focus}</p><p>${p.details}</p></div></section>
  <section class="row"><h2>${p.education}</h2><div><b>${p.school}</b><p>${p.degree}</p></div></section>`,
