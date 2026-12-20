@@ -8,19 +8,15 @@
 
 Москва · Удалённо · Полная занятость
 
-Проектирую платежи для бизнеса в Т‑Банке. Описываю, как деньги проходят между системами, какие проверки нужны и что делать, если один из сервисов недоступен.
+Работаю над платёжным шлюзом Т‑Банка для расчётов между компаниями. Им пользуются и небольшие фирмы, и крупные предприятия.
 
-С 2021 года работаю в Т‑Банке. Начинал с интернет-эквайринга и процессов поддержки. С августа 2023 года занимаюсь платёжным шлюзом для компаний от малого бизнеса до крупных предприятий.
+В 2021 году я пришёл в Т‑Банк и начал с интернет-эквайринга и поддержки клиентов. С августа 2023 года проектирую платёжные процессы и интеграции. Вместе с командой продукта уточняю и проверяю требования, а с разработчиками и QA разбираю, как должен проходить платёж и что делать, если один из сервисов не отвечает.
 
-Работаю с владельцами продуктов, разработчиками и QA. Вместе проверяем гипотезы, согласуем контракты API и тестируем платёжные сценарии от первого запроса до результата операции.
+Описываю бизнес-логику и контракты API, проектирую интеграции через REST, SOAP и Kafka. Определяю, на каких этапах нужны AML- и антифрод-проверки. Для высоконагруженных систем задаю требования к производительности и отказоустойчивости, определяю, какие события и метрики помогут обнаружить сбой.
+
+Пишу SQL-запросы и изучаю хранимые процедуры, чтобы проследить, как данные передаются между базами Oracle и PostgreSQL. Моделирую процессы в BPMN и UML, веду задачи в Jira и документацию в Confluence. Провожу интеграционные и сквозные (E2E) тесты, а после запуска помогаю команде разбирать инциденты.
 
 Русский — родной. Гражданство и разрешение на работу — Россия. Без командировок.
-
-### Синхронный платёжный сценарий
-
-- **≈ 1,5 млн** — транзакций в месяц
-- **99,9 %** — успешных операций
-- **< 1 с** — время ответа на P95
 
 ## Опыт
 
@@ -96,19 +92,15 @@
 
 Moscow · Remote · Full-time
 
-I design business payment flows at T‑Bank. I define how money moves between systems, which checks to run and how to handle a service outage.
+I work on T‑Bank’s B2B payment gateway. Our customers range from small businesses to large enterprises.
 
-I joined T‑Bank in 2021, working on online acquiring and support processes. Since August 2023, I’ve worked on a payment gateway for companies ranging from small businesses to large enterprises.
+I joined T‑Bank in 2021 and started out in online acquiring and customer support. Since August 2023, I’ve been designing payment flows and integrations. I work with the product team to clarify and validate requirements, then walk through each payment step with developers and QA engineers, including what should happen if a service stops responding.
 
-I work with product owners, developers and QA engineers to test hypotheses, agree on API contracts and verify payment flows from the initial request to the final outcome.
+I define business rules and API contracts, design integrations using REST, SOAP and Kafka, and determine where to run anti-money laundering (AML) and fraud checks. For systems that handle high transaction volumes, I set performance and resilience requirements and identify the events and metrics we need to detect failures.
+
+I write SQL queries and review stored procedures to trace how data moves between Oracle and PostgreSQL. I model processes in BPMN and UML, track tasks in Jira and maintain documentation in Confluence. I also run integration and end-to-end (E2E) tests and help investigate production incidents.
 
 Native Russian speaker. Russian citizen authorised to work in Russia. Unavailable for business travel.
-
-### Synchronous payment flow
-
-- **≈ 1.5M** — transactions per month
-- **99.9%** — success rate
-- **< 1 s** — P95 response time
 
 ## Experience
 

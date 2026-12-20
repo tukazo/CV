@@ -4,8 +4,7 @@ const list = lines => lines.map(v=>'- '+v).join('\n')
 const page = p => [
 '# '+p.name+' · '+p.role,
 Object.entries(links).map(([k,v])=>'['+k+']('+v+')').join(' · '),
-p.city+' · '+p.mode,p.intro,p.about,p.focus,p.details,
-'### '+p.caption,list(p.metrics.map(([v,k])=>'**'+v+'** — '+k)),
+p.city+' · '+p.mode,p.intro,p.about,p.focus,p.tools,p.details,
 '## '+p.tabs[1],
 ...p.jobs.flatMap(([c,d,r,a])=>['### '+c+' · '+r,d,list(a)]),
 '## '+p.tabs[2],list(p.skills.map(([k,v])=>'**'+k+'** — '+v)),
