@@ -10,7 +10,7 @@ a{color:inherit;text-decoration:none}
 .langs{border:1px solid var(--line);border-radius:8px;padding:3px}
 button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:0;border-radius:5px;padding:8px 14px}
 .langs button{font:bold 12px Arial;padding:7px 10px}
-[aria-pressed=true],#run{background:var(--green);color:white}
+[aria-pressed=true]{background:var(--green);color:white}
 button:disabled{opacity:.5;cursor:default}
 nav{gap:34px;border-bottom:1px solid var(--line);color:var(--gray);font-size:15px;flex-wrap:wrap}
 nav a{padding:12px 0;border-bottom:2px solid transparent;margin-bottom:-1px}
@@ -23,21 +23,16 @@ small{font:bold 12px/1.5 Arial;letter-spacing:.13em;text-transform:uppercase}
 p{margin:0 0 14px}
 .hero p{font-size:18px;margin:22px 0;max-width:76ch}
 .meta{color:var(--gray);font-size:14px;margin-top:8px}
-.row,.editor{display:grid;grid-template-columns:32% 1fr;gap:4%;padding:32px 0}
+.row{display:grid;grid-template-columns:32% 1fr;gap:4%;padding:32px 0}
 .hero+.row,.row+.row{border-top:1px solid var(--line)}
 li{padding-left:6px;margin-bottom:14px}
 li::marker{color:var(--green)}
 ul{padding-left:18px}
-.editor{grid-template-columns:48% 48%}
-textarea,#output{display:block;width:100%;margin:12px 0;padding:16px;border:1px solid var(--line);border-radius:10px;background:white;height:340px;overflow:auto}
-textarea{font:15px/1.6 monospace;resize:vertical}
-#output img{display:block;max-width:100%}
-#output a{color:var(--green)}
 @media(max-width:760px){
 header{gap:12px;flex-wrap:wrap;padding:16px 0}
 #links{order:3;width:100%}
 nav{gap:0 16px;font-size:14px}
-.hero,.row,.editor{display:block;padding:28px 0}
+.hero,.row{display:block;padding:28px 0}
 .hero p{font-size:16px}
 .row>div+div,.row>b+div{margin-top:12px}
 }
@@ -46,3 +41,7 @@ nav{justify-content:space-between;font-size:13px;gap:0 4px}
 .langs button{padding:7px 8px}
 .brand{font-size:15px;gap:7px}
 }
+article h2+p{margin-top:14px}
+h3{font-size:16px;margin:24px 0 10px}
+.works a{display:block;color:var(--green);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;margin-bottom:6px}
+.works a:hover{text-decoration-thickness:2px}

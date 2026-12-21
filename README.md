@@ -8,47 +8,57 @@
 
 Москва · Удалённо · Полная занятость
 
-Работаю над платёжным шлюзом Т‑Банка для расчётов между компаниями. Им пользуются и небольшие фирмы, и крупные предприятия.
+Работаю системным аналитиком в продуктовой команде Т-Банка. Мы разрабатываем платёжную платформу для бизнеса.
 
-В 2021 году я пришёл в Т‑Банк и начал с интернет-эквайринга и поддержки клиентов. С августа 2023 года проектирую платёжные процессы и интеграции. Вместе с командой продукта уточняю и проверяю требования, а с разработчиками и QA разбираю, как должен проходить платёж и что делать, если один из сервисов не отвечает.
+## Обо мне
 
-Описываю бизнес-логику и контракты API, проектирую интеграции через REST, SOAP и Kafka. Определяю, на каких этапах нужны AML- и антифрод-проверки. Для высоконагруженных систем задаю требования к производительности и отказоустойчивости, определяю, какие события и метрики помогут обнаружить сбой.
+Выясняю, что нужно пользователям, собираю и анализирую требования. Вместе с разработчиками, QA и смежными командами прорабатываю технические решения и сопровождаю их от обсуждения архитектуры до запуска.
 
-Пишу SQL-запросы и изучаю хранимые процедуры, чтобы проследить, как данные передаются между базами Oracle и PostgreSQL. Моделирую процессы в BPMN и UML, веду задачи в Jira и документацию в Confluence. Провожу интеграционные и сквозные (E2E) тесты, а после запуска помогаю команде разбирать инциденты.
+Проектирую платёжные процессы, модели данных и интеграции через REST, SOAP и Kafka. Продумываю, как система должна работать при сбоях. Описываю решения в ADR и RFS, моделирую процессы в BPMN и UML.
 
 Русский — родной. Гражданство и разрешение на работу — Россия. Без командировок.
 
 ## Опыт
 
-### Т‑Банк · Системный аналитик
+### Т-Банк · Системный аналитик
 
 Август 2023 — настоящее время
 
-- Спроектировал синхронный сценарий для 1,5 млн транзакций в месяц. Доля успешных операций составила 99,9 %, а 95 % запросов выполнялись быстрее чем за секунду.
-- Спроектировал платежи для «Долями» и «Кубышки», включая интеграцию с микрокредитной компанией и перевод трафика на новую реализацию.
-- Для запуска кредитных карт юридических лиц проработал комиссии, реквизиты, лимиты, маршрутизацию, проверки AML и антифрод, защиту от арбитража и финансовых потерь.
-- Перевёл документацию API интернет-эквайринга на OpenAPI 3.0. Нагрузка на поддержку снизилась примерно на 40 %.
-- Участвовал в миграции платёжных процессов с Oracle на PostgreSQL. Разбирал SQL, хранимые процедуры, связи между базами и зависимости банковских систем.
-- Собираю требования, проверяю их на противоречия и оцениваю влияние изменений на архитектуру. Использую ИИ для анализа требований и сравнения вариантов решения.
-- Описываю бизнес-логику, функциональные и нефункциональные требования, ADR/RFS, JTBD, пользовательские истории и критерии приёмки. Провожу уточнение бэклога, «Три амиго» и Planning Poker.
-- Проектирую модели данных, REST/SOAP API, обмен событиями через Kafka и резервные сценарии при сбоях. Документирую процессы в BPMN и UML.
-- Готовлю тестовые среды, провожу интеграционные и сквозные тесты, регистрирую дефекты и сопровождаю запуск. Описываю мониторинг и инструкции для поддержки и SRE.
+Системный аналитик в продуктовой команде разработки платежной платформы для бизнеса.
 
-### Т‑Банк · Ведущий бизнес-аналитик
+#### Ключевой вклад
+
+- Провожу сбор и анализ требований, выявляю потребности пользователей и прорабатываю варианты технических решений.
+- Прорабатываю инициативы от бизнес-гипотез до технических решений совместно с разработчиками, QA и смежными командами.
+- Описываю функциональные и нефункциональные требования, проектные решения (ADR/RFS), BPMN/UML-диаграммы, JTBD, User Story и Acceptance Criteria. Провожу груминг, 3 Amigo и Planning Poker для проработки и оценки задач.
+- Проектирую платежные процессы, REST/SOAP API, Kafka-интеграции, модели данных и сценарии отказоустойчивости.
+- Сопровождаю полный цикл реализации решений: от архитектурных обсуждений и разработки до интеграционного тестирования и запуска.
+- Применяю AI-инструменты для анализа требований, выявления противоречий и проработки технических решений.
+
+#### Ключевые достижения
+
+- Спроектировал платёжные сценарии для продуктов «Долями» и «Кубышка», обеспечив поддержку новых бизнес-моделей и интеграцию с МКК.
+- Спроектировал синхронный платёжный сценарий с показателями 99,9% SR и P95 менее 1 секунды при нагрузке около 1,5 млн транзакций в месяц.
+- Участвовал в запуске кредитных карт для юридических лиц: проектировал комиссии, лимиты, маршрутизацию платежей и механизмы защиты от финансовых потерь.
+- Перевел документацию API интернет-эквайринга на OpenAPI 3.0, что позволило сократить нагрузку на поддержку примерно на 40%.
+
+### Т-Банк · Ведущий бизнес-аналитик
 
 Сентябрь 2021 — август 2023
 
-- Анализировал обращения, метрики и процессы. Оценивал влияние гипотез на выручку, потери, расходы и клиентский опыт. Согласовывал требования и сопровождал изменения до запуска.
-- Моделировал текущие и целевые процессы и путь клиента. Для нового сервиса поддержки изучил схемы Oracle, HTTP-методы и код, описал структуры данных и ответы REST API в OpenAPI 3.0.
-- Внедрил Scrum в R&D-команде поддержки. Управлял приоритетами бэклога, участвовал в постановке OKR. Настроил отчётность по Lead Time, Time to Market, WIP и SLA в Jira и Metabase.
-- Разработал регламент массовых инцидентов и дашборды Grafana. Согласовал порядок общения с клиентами, подготовил CJM и макеты личного кабинета в Figma.
-- В интернет-эквайринге писал документацию для клиентов и поддержки, моделировал процессы в Bizagi и Camunda, разбирал инциденты на третьей линии и автоматизировал обработку обращений в Usedesk.
-- Обучал вторую линию работе со Swagger UI, логами Kibana и хранимыми процедурами. Писал SQL-запросы для отчётности в Oracle и PostgreSQL.
-- Настроил автоматическое развёртывание приложения с ролевым доступом для нескольких организаций на Spirit PaaS через GitLab CI/CD.
+#### Ключевой вклад
 
-### Роскосмос · Технический писатель
+- Выявлял потребности пользователей и бизнеса через анализ клиентских обращений, продуктовых метрик и существующих процессов.
+- Формировал и оценивал бизнес-гипотезы, предлагал решения, согласовывал требования со стейкхолдерами и сопровождал инициативы до внедрения.
+- Анализировал влияние изменений на выручку, финансовые потери, операционные затраты и клиентский опыт.
+- Оптимизировал клиентские сценарии и бизнес-процессы, моделировал AS-IS/TO-BE, BPMN и CJM.
+- Управлял бэклогом и приоритетами, участвовал в формировании OKR и развитии процессов поставки.
 
-Октябрь 2018 — сентябрь 2021
+#### Ключевые достижения
+
+- Внедрил Scrum-подход в новой R&D-команде поддержки, выстроил регулярное планирование и контроль реализации изменений.
+- Настроил процессы и отчётность в Jira и Metabase с мониторингом Lead Time, Time to Market, WIP и SLA.
+- Инициировал улучшения клиентских сценариев на основе анализа обращений и бизнес-метрик с приоритетом на снижение финансовых потерь и операционных издержек.
 
 ## Навыки
 
@@ -68,19 +78,24 @@
 ## Работы
 
 - Требования и пользовательские сценарии — Пока нет материалов
-- Бизнес-процессы · BPMN — Пока нет материалов
-- Контракты API · OpenAPI — Пока нет материалов
-- Модели данных · ERD — Пока нет материалов
-- Диаграммы UML — Пока нет материалов
-- Архитектурные решения · ADR — Пока нет материалов
+- [Бизнес-процессы · BPMN](works/BPMN/)
+- [Контракты API · OpenAPI](https://developer.tbank.ru/eacq/api)
+- [Модели данных · ERD](works/ERD/)
+- [Диаграммы последовательности · Sequence](works/Sequence/)
+- [Диаграммы активности · Activity](works/Activity/)
+- [Архитектурные решения · ADR](works/ADR/)
 
-## PlantUML
+## Как добавить работу
 
-По кнопке код отправляется на публичный сервер plantuml.com. Не вводите конфиденциальные данные.
+- Сохраните экспорт Camunda с графической разметкой BPMN DI в works/BPMN (.bpmn или .xml).
+- Положите по одной схеме PlantUML в файл .puml или .plantuml в works/ERD, works/Sequence или works/Activity. Используйте UTF-8 и автономные схемы без внешних include.
+- Добавьте PDF в works/ADR. Название ссылки берётся из имени файла. Можно создавать подпапки.
 
-## Запуск сайта
+**Локально** запустите `node build.cjs --watch` из корня проекта и откройте index.html через IntelliJ IDEA. Оставьте команду запущенной во время редактирования. Вкладка «Работы» на localhost обновляется автоматически. Для разовой сборки выполните `node build.cjs` и обновите страницу. При открытии прямо с диска обновите страницу после сборки. Файл works.js создаётся автоматически.
 
-Откройте `index.html` в браузере. Для GitHub Pages выберите корень ветки main в Settings → Pages. Сборка не требуется. На вкладке PlantUML вставьте исходный текст и нажмите «Построить схему». Нужен интернет. Длинные схемы могут превысить ограничение длины URL. После правок в `profile.js` обновите README командой `node readme.cjs`.
+Нужны Node.js 20+ и для PlantUML Java 17+ с curl. При первой сборке UML загрузится PlantUML. Схемы строятся локально. BPMN отображается через bpmn-js 18.6.1 (vendor/LICENSE). Для обновления README после правок profile.js выполните `node readme.cjs`.
+
+**GitHub Pages** — один раз выберите Settings → Pages → Source → GitHub Actions. После каждого push в main сайт собирается и публикуется заново. Добавляйте только материалы, которые разрешено публиковать. В том числе проверьте содержимое XML и PDF.
 
 ---
 
@@ -92,47 +107,57 @@
 
 Moscow · Remote · Full-time
 
-I work on T‑Bank’s B2B payment gateway. Our customers range from small businesses to large enterprises.
+I’m a systems analyst at T-Bank. My product team builds a payment platform for businesses.
 
-I joined T‑Bank in 2021 and started out in online acquiring and customer support. Since August 2023, I’ve been designing payment flows and integrations. I work with the product team to clarify and validate requirements, then walk through each payment step with developers and QA engineers, including what should happen if a service stops responding.
+## About
 
-I define business rules and API contracts, design integrations using REST, SOAP and Kafka, and determine where to run anti-money laundering (AML) and fraud checks. For systems that handle high transaction volumes, I set performance and resilience requirements and identify the events and metrics we need to detect failures.
+I identify user needs and analyse requirements. I work with developers, QA engineers and other teams to design solutions and see them through from architecture discussions to launch.
 
-I write SQL queries and review stored procedures to trace how data moves between Oracle and PostgreSQL. I model processes in BPMN and UML, track tasks in Jira and maintain documentation in Confluence. I also run integration and end-to-end (E2E) tests and help investigate production incidents.
+I design payment flows, data models and integrations using REST, SOAP and Kafka. I plan how the system should handle failures, document decisions in ADRs and RFS documents, and model processes in BPMN and UML.
 
 Native Russian speaker. Russian citizen authorised to work in Russia. Unavailable for business travel.
 
 ## Experience
 
-### T‑Bank · Systems Analyst
+### T-Bank · Systems Analyst
 
 August 2023 – present
 
-- Designed a synchronous payment flow handling around 1.5 million monthly transactions with a 99.9% success rate and P95 latency under one second.
-- Designed payment flows for Dolyami and Kubyshka, including integration with a microcredit company and migration of traffic to the new implementation.
-- For the corporate credit card launch, defined fees, bank details, limits, payment routing, AML and fraud checks, and safeguards against arbitrage and financial losses.
-- Migrated online acquiring API documentation to OpenAPI 3.0, reducing the support workload by about 40%.
-- Helped migrate payment processes from Oracle to PostgreSQL by analysing SQL, stored procedures, database integrations and dependencies across banking systems.
-- Gather requirements and assess the architectural impact of changes. Use AI tools to identify conflicting requirements and compare technical solutions.
-- Document business logic, functional and non-functional requirements, ADRs, RFS, JTBD, user stories and acceptance criteria. Facilitate backlog refinement, Three Amigos and Planning Poker sessions.
-- Design data models, REST and SOAP APIs, Kafka event flows and fallback scenarios. Model processes in BPMN and UML.
-- Prepare test environments, run integration and end-to-end tests, report defects and support releases. Define monitoring requirements and write runbooks for support and SRE teams.
+I work as a systems analyst on the product team developing a payment platform for businesses.
 
-### T‑Bank · Lead Business Analyst
+#### Key contributions
+
+- I gather and analyse requirements, identify user needs and explore technical options.
+- I work with developers, QA engineers and other teams to turn business hypotheses into technical solutions.
+- I document functional and non-functional requirements, design decisions (ADR/RFS), BPMN and UML diagrams, JTBD, user stories and acceptance criteria. I facilitate backlog refinement, Three Amigos and Planning Poker sessions to clarify and estimate work.
+- I design payment flows, REST and SOAP APIs, Kafka integrations, data models and fallback scenarios.
+- I follow solutions through architecture discussions, development, integration testing and launch.
+- I use AI tools to analyse requirements, spot inconsistencies and explore technical solutions.
+
+#### Key achievements
+
+- Designed payment flows for Dolyami and Kubyshka to support new business models and integration with a microcredit company.
+- Designed a synchronous payment flow with a 99.9% success rate and P95 latency under one second at around 1.5 million transactions per month.
+- Contributed to the launch of corporate credit cards by designing fees, limits, payment routing and safeguards against financial losses.
+- Migrated online acquiring API documentation to OpenAPI 3.0, reducing the support workload by about 40%.
+
+### T-Bank · Lead Business Analyst
 
 September 2021 – August 2023
 
-- Analysed support requests, metrics and processes. Assessed how proposed changes would affect revenue, losses, costs and customer experience. Agreed on requirements with stakeholders and followed changes through rollout.
-- Mapped current and target processes and customer journeys. Reviewed Oracle schemas, HTTP methods and source code to specify REST API data structures and responses in OpenAPI 3.0 for a new support service.
-- Introduced Scrum to a support R&D team. Prioritised the backlog, helped set OKRs and built Jira and Metabase reports for lead time, time to market, WIP and SLA compliance.
-- Defined major incident procedures and built Grafana dashboards. Coordinated customer communications and created customer journey maps and account mockups in Figma.
-- Wrote online acquiring guides for customers and support teams, modelled processes in Bizagi and Camunda, handled third-line incidents and automated ticket processing in Usedesk.
-- Trained second-line support staff in Swagger UI, Kibana logs and stored procedures. Wrote SQL queries for Oracle and PostgreSQL reports.
-- Configured GitLab CI/CD to deploy a multi-tenant application with role-based access control on Spirit PaaS.
+#### Key contributions
 
-### Roscosmos · Technical Writer
+- Identified user and business needs by analysing customer enquiries, product metrics and existing processes.
+- Formulated and evaluated business hypotheses, proposed solutions, agreed on requirements with stakeholders and followed initiatives through implementation.
+- Assessed how changes affected revenue, financial losses, operating costs and customer experience.
+- Improved customer journeys and business processes using AS-IS and TO-BE models, BPMN and customer journey maps.
+- Managed the backlog and priorities, helped define OKRs and improved delivery processes.
 
-October 2018 – September 2021
+#### Key achievements
+
+- Introduced Scrum in a new support R&D team and established regular planning and progress reviews.
+- Set up workflows and reporting in Jira and Metabase to track lead time, time to market, WIP and SLA compliance.
+- Initiated improvements to customer journeys based on customer enquiries and business metrics, prioritising reductions in financial losses and operating costs.
 
 ## Skills
 
@@ -152,16 +177,21 @@ Computer and Automated Systems Software · Engineering programme · Incomplete h
 ## Portfolio
 
 - Requirements and user scenarios — No entries yet
-- Business processes · BPMN — No entries yet
-- API contracts · OpenAPI — No entries yet
-- Data models · ERD — No entries yet
-- UML diagrams — No entries yet
-- Architecture decisions · ADR — No entries yet
+- [Business processes · BPMN](works/BPMN/)
+- [API contracts · OpenAPI](https://developer.tbank.ru/eacq/api)
+- [Data models · ERD](works/ERD/)
+- [Sequence diagrams](works/Sequence/)
+- [Activity diagrams](works/Activity/)
+- [Architecture decisions · ADR](works/ADR/)
 
-## PlantUML
+## Adding work
 
-Rendering sends the code to the public plantuml.com server. Do not enter confidential data.
+- Place Camunda files with BPMN DI layout (.bpmn or .xml) in works/BPMN.
+- Save one standalone UTF-8 PlantUML diagram per .puml or .plantuml file in works/ERD, works/Sequence or works/Activity. External includes are disabled.
+- Place PDFs in works/ADR. File names become link labels. Subfolders are supported.
 
-## Running the site
+Run `node build.cjs --watch` in the project root and open index.html via IntelliJ IDEA. Keep the command running for live updates on localhost. For a one-time build run `node build.cjs` and refresh the page. Refresh manually when opening from disk. The build generates works.js.
 
-Open `index.html` in a browser. For GitHub Pages, select the root of the main branch under Settings → Pages. No build is required. Paste source into the PlantUML tab and click Render diagram. Rendering requires internet access. Long diagrams may exceed URL length limits. Run `node readme.cjs` after editing `profile.js` to refresh this README.
+Use Node.js 20+. PlantUML requires Java 17+ and curl. The first UML build downloads PlantUML and renders locally. BPMN uses bpmn-js 18.6.1 (vendor/LICENSE). Run `node readme.cjs` after editing profile.js.
+
+For GitHub Pages select Settings → Pages → Source → GitHub Actions once. Each push to main rebuilds and publishes the site. Only add files cleared for publication, including all XML and PDF content.
