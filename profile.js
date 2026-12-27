@@ -54,7 +54,7 @@ const profile = {
  ['Тестирование и эксплуатация','Приёмочные, интеграционные и сквозные тесты, наблюдаемость, Grafana, Kibana, GitLab CI/CD, RBAC'],
  ['Командная работа','Agile, Scrum, Jira, OKR, Planning Poker, «Три амиго», управление бэклогом']],
  categories:['Требования и пользовательские сценарии','Бизнес-процессы · BPMN','Контракты API · OpenAPI','Модели данных · ERD','Диаграммы последовательности · Sequence','Диаграммы активности · Activity','Архитектурные решения · ADR'],
- empty:'Пока нет материалов',nav:'Разделы', duties:'Ключевой вклад', results:'Ключевые достижения',api:'API интернет-эквайринга Т-Банка'
+ nav:'Разделы', duties:'Ключевой вклад', results:'Ключевые достижения',api:'API интернет-эквайринга Т-Банка'
  },
  en:{
  name:'Vitaliy Denisov', role:'Systems Analyst', city:'Moscow', mode:'Remote · Full-time',
@@ -111,7 +111,7 @@ const profile = {
  ['Testing and operations','Acceptance, integration and end-to-end testing, observability, Grafana, Kibana, GitLab CI/CD, RBAC'],
  ['Team practices','Agile, Scrum, Jira, OKRs, Planning Poker, Three Amigos, backlog management']],
  categories:['Requirements and user scenarios','Business processes · BPMN','API contracts · OpenAPI','Data models · ERD','Sequence diagrams','Activity diagrams','Architecture decisions · ADR'],
- empty:'No entries yet',nav:'Sections', duties:'Key contributions', results:'Key achievements',api:'T-Bank online acquiring API'
+ nav:'Sections', duties:'Key contributions', results:'Key achievements',api:'T-Bank online acquiring API'
  }}
 const links = {LinkedIn:'https://www.linkedin.com/in/sa-vitality-korshikov/',GitHub:'https://github.com/tukazo'}
 
