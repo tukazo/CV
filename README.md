@@ -2,7 +2,7 @@
 
 <a id="ru"></a>
 
-# Виталий Денисов · Системный аналитик
+# Виталий Коршиков · Системный аналитик
 
 [LinkedIn](https://www.linkedin.com/in/sa-vitality-korshikov/) · [GitHub](https://github.com/tukazo)
 
@@ -101,7 +101,7 @@
 
 <a id="en"></a>
 
-# Vitaliy Denisov · Systems Analyst
+# Vitaliy Korshikov · Systems Analyst
 
 [LinkedIn](https://www.linkedin.com/in/sa-vitality-korshikov/) · [GitHub](https://github.com/tukazo)
 
